@@ -1,0 +1,8 @@
+{
+  "name": "secfea-onboarding",
+  "description": "Intern onboarding guide for the Security Features Team at Salesforce/Tableau, managed by Wendy Wei. Covers team mission, tooling, Slack channels, sprint process, coding practices, and first-week checklist.",
+  "version": "1.0.0",
+  "author": {
+    "name": "ppalave"
+  }
+}

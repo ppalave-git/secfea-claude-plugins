@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "secfea-claude-plugins",
+  "description": "Security Features Team (SecFea) plugins for AI Expert Suite — intern onboarding and team guides.",
+  "owner": {
+    "name": "ppalave"
+  },
+  "plugins": [
+    {
+      "name": "secfea-onboarding",
+      "description": "Intern onboarding guide for the Security Features Team at Salesforce/Tableau, managed by Wendy Wei. Covers team mission, tooling, Slack channels, sprint process, coding practices, and first-week checklist.",
+      "source": "./plugins/secfea-onboarding"
+    }
+  ]
+}
